@@ -1,5 +1,8 @@
 # Welcome to the ARWT wiki!
 
+ARWT is an experimental library that aims to use the **Unity **engine to create and build **AR web applications.**
+ARWT acts as a bridge between Unity and the best AR libraries available for the Web.
+
 ## Unity Version
 
 We’re developing ARWT using **Unity 2019.4 LTS**, since we've not tested previous versions we highly recommend using Unity from this version.
